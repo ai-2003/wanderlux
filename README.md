@@ -10,17 +10,6 @@ cost, and lets them request an appointment or send a message.
 
 ---
 
-## Student details
-
-```text
-Student Name: Rupali Thakur
-Student ID:   S20260577
-Unit:         ICT502 - Internet and Web Development
-Assessment:   Assessment 2 - Individual Coding Project
-```
-
----
-
 ## Technologies used
 
 - HTML5 (semantic elements: `header`, `nav`, `main`, `section`, `article`, `form`, `footer`)
