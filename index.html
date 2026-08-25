@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLux Travel Agency | Personalised Holiday Planning</title>
+    <meta name="description" content="WanderLux Travel Agency plans personalised holidays, guided tours and custom travel packages to Bali, Paris, Tokyo, the Maldives, Dubai and Sydney.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- Header and navigation (repeated on every page) -->
+<header class="site-header">
+    <div class="container nav-bar">
+        <a href="index.html" class="logo">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                <rect width="64" height="64" rx="14" fill="#0e2a47"></rect>
+                <path d="M12 36l40-16-16 40-5-15-19-9z" fill="#e0a93b"></path>
+                <circle cx="44" cy="20" r="3" fill="#17959e"></circle>
+            </svg>
+            Wander<span>Lux</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="calculator.html">Trip Calculator</a></li>
+                <li><a href="appointment.html">Appointment</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-cta"><a href="appointment.html" class="btn btn-primary btn-small">Book a Consultation</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- Hero with rotating destination banner -->
+    <section class="hero">
+        <div class="slider" id="slider">
+            <div class="slide active" style="background-image: url('images/bali.jpg');" role="img" aria-label="The tiered roofs of Pura Ulun Danu Bratan water temple reflected in a lake in Bali"></div>
+            <div class="slide" style="background-image: url('images/maldives.jpg');" role="img" aria-label="Aerial view of overwater villas curving across a turquoise Maldives lagoon"></div>
+            <div class="slide" style="background-image: url('images/paris.jpg');" role="img" aria-label="Aerial view of the Eiffel Tower and the Paris skyline at sunset"></div>
+        </div>
+
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <span class="eyebrow">Travel made personal</span>
+                <h1>Holidays planned around you, not a brochure</h1>
+                <p class="tagline">WanderLux is a small travel agency that helps you choose the right destination,
+                    book the right stay, and travel without the stress of organising everything yourself.</p>
+                <div class="hero-buttons">
+                    <a href="destinations.html" class="btn btn-primary">Browse Destinations</a>
+                    <a href="calculator.html" class="btn btn-outline">Estimate My Trip Cost</a>
+                </div>
+            </div>
+
+            <p class="slide-caption" id="slideCaption">Bali, Indonesia &mdash; from AUD $1,199</p>
+
+            <div class="slider-dots" id="sliderDots">
+                <button type="button" class="active" aria-label="Show slide 1"></button>
+                <button type="button" aria-label="Show slide 2"></button>
+                <button type="button" aria-label="Show slide 3"></button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Short introduction to WanderLux -->
+    <section class="section">
+        <div class="container split reveal">
+            <div>
+                <span class="eyebrow">About WanderLux</span>
+                <h2>A travel agency that actually talks to you first</h2>
+                <p>WanderLux opened in Melbourne to give travellers a real alternative to booking everything
+                    alone at midnight. We ask where you want to go, what you enjoy and what you would rather
+                    avoid, then we build the trip around those answers.</p>
+                <p>Every package we suggest is checked by one of our consultants, so you always know who to
+                    call if something changes while you are away.</p>
+                <ul class="feature-list">
+                    <li><strong>Personal service</strong> &ndash; one consultant looks after your booking from start to finish.</li>
+                    <li><strong>Honest advice</strong> &ndash; we tell you when a destination is not the right fit.</li>
+                    <li><strong>Flexible planning</strong> &ndash; change dates, hotels or tours before you pay in full.</li>
+                </ul>
+                <p><a href="about.html" class="btn btn-dark btn-small">More about our team</a></p>
+            </div>
+            <div>
+                <img src="images/sydney.jpg" alt="The Sydney Opera House and city skyline seen across the harbour">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured destinations -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Featured destinations</span>
+                <h2>Places our customers keep asking about</h2>
+                <p>A few of the destinations we book most often. Prices shown are starting points for a
+                    standard package and include accommodation and selected tours.</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card reveal">
+                    <img src="images/bali.jpg" alt="Pura Ulun Danu Bratan water temple on a misty lake in Bali">
+                    <div class="card-body">
+                        <span class="tag">Beach &amp; culture</span>
+                        <h3>Bali, Indonesia</h3>
+                        <p>Rice terraces, temples and quiet beaches in the south. A short flight from Australia
+                            and easy on the budget.</p>
+                        <p class="price">from AUD $1,199 <small>5 nights, twin share</small></p>
+                        <a href="destinations.html#bali" class="btn btn-primary btn-small">Explore Bali</a>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="images/tokyo.jpg" alt="Tokyo Tower lit up at dusk with Mount Fuji rising behind the city skyline">
+                    <div class="card-body">
+                        <span class="tag">City &amp; food</span>
+                        <h3>Tokyo, Japan</h3>
+                        <p>Six days of neighbourhoods, food markets and day trips, with rail passes sorted
+                            before you land.</p>
+                        <p class="price">from AUD $1,699 <small>6 nights, twin share</small></p>
+                        <a href="destinations.html#tokyo" class="btn btn-primary btn-small">Explore Tokyo</a>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="images/maldives.jpg" alt="Overwater villas lining a sandbank in the Maldives, photographed from the air">
+                    <div class="card-body">
+                        <span class="tag">Honeymoon</span>
+                        <h3>Maldives</h3>
+                        <p>Our most popular honeymoon booking. Overwater villas, seaplane transfers and very
+                            little to organise.</p>
+                        <p class="price">from AUD $2,499 <small>5 nights, twin share</small></p>
+                        <a href="destinations.html#maldives" class="btn btn-primary btn-small">Explore Maldives</a>
+                    </div>
+                </article>
+            </div>
+
+            <p style="text-align:center; margin-top:34px;" class="reveal">
+                <a href="destinations.html" class="btn btn-dark">See all destinations and services</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Popular travel packages -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Popular packages</span>
+                <h2>Ready-made trips you can still change</h2>
+                <p>These are example starting prices. Tell us your dates and we will rebuild the package
+                    around them.</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card reveal">
+                    <img src="images/paris.jpg" alt="The Eiffel Tower above the rooftops of Paris in warm evening light">
+                    <div class="card-body">
+                        <h3>Paris Romance</h3>
+                        <p>Five nights near Saint-Germain, a Seine dinner cruise and skip-the-queue museum entry.</p>
+                        <ul class="card-meta">
+                            <li><strong>Duration:</strong> 5 nights</li>
+                            <li><strong>Travel type:</strong> Honeymoon / couples</li>
+                        </ul>
+                        <p class="price">from AUD $1,899 <small>per person, twin share</small></p>
+                        <a href="calculator.html" class="btn btn-primary btn-small">Estimate Cost</a>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="images/dubai.jpg" alt="The Dubai Frame with the city skyline behind it at sunrise">
+                    <div class="card-body">
+                        <h3>Dubai Highlights</h3>
+                        <p>Four nights with a desert safari, observation deck tickets and airport transfers included.</p>
+                        <ul class="card-meta">
+                            <li><strong>Duration:</strong> 4 nights</li>
+                            <li><strong>Travel type:</strong> City break</li>
+                        </ul>
+                        <p class="price">from AUD $1,599 <small>per person, twin share</small></p>
+                        <a href="calculator.html" class="btn btn-primary btn-small">Estimate Cost</a>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="images/sydney.jpg" alt="The Sydney Opera House and harbour with the city skyline behind">
+                    <div class="card-body">
+                        <h3>Sydney Explorer</h3>
+                        <p>A short domestic getaway with harbour views, a guided coastal walk and a ferry pass.</p>
+                        <ul class="card-meta">
+                            <li><strong>Duration:</strong> 3 nights</li>
+                            <li><strong>Travel type:</strong> Domestic</li>
+                        </ul>
+                        <p class="price">from AUD $799 <small>per person, twin share</small></p>
+                        <a href="calculator.html" class="btn btn-primary btn-small">Estimate Cost</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Why choose us</span>
+                <h2>What you get when you book through WanderLux</h2>
+            </div>
+
+            <div class="service-grid">
+                <div class="service reveal">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <path d="M12 21s-7-4.5-7-10a7 7 0 1 1 14 0c0 5.5-7 10-7 10z"></path>
+                            <circle cx="12" cy="11" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <h3>Destination knowledge</h3>
+                    <p>Our consultants have travelled the routes we sell and keep notes on what is worth the money.</p>
+                </div>
+
+                <div class="service reveal">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                            <path d="M8 3v4M16 3v4M3 11h18"></path>
+                        </svg>
+                    </div>
+                    <h3>Flexible planning</h3>
+                    <p>Dates, hotels and tours can be adjusted while your booking is still being put together.</p>
+                </div>
+
+                <div class="service reveal">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"></path>
+                            <path d="M9.5 12l2 2 3.5-4"></path>
+                        </svg>
+                    </div>
+                    <h3>Clear pricing</h3>
+                    <p>Every quote lists what is included, so there are no surprise charges the week you fly.</p>
+                </div>
+
+                <div class="service reveal">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <path d="M4 12a8 8 0 0 1 16 0v5a3 3 0 0 1-3 3h-2"></path>
+                            <rect x="2" y="12" width="4" height="6" rx="1.5"></rect>
+                            <rect x="18" y="12" width="4" height="6" rx="1.5"></rect>
+                        </svg>
+                    </div>
+                    <h3>Support while away</h3>
+                    <p>If a flight moves or a hotel changes, you have a phone number that reaches a real person.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel statistics -->
+    <section class="stats">
+        <div class="container stats-grid reveal">
+            <div>
+                <p class="stat-number">2,400+</p>
+                <p class="stat-label">Trips booked since 2019</p>
+            </div>
+            <div>
+                <p class="stat-number">38</p>
+                <p class="stat-label">Countries in our network</p>
+            </div>
+            <div>
+                <p class="stat-number">4.8/5</p>
+                <p class="stat-label">Average customer rating</p>
+            </div>
+            <div>
+                <p class="stat-number">24/7</p>
+                <p class="stat-label">Support while you travel</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Customer feedback</span>
+                <h2>What our travellers say</h2>
+            </div>
+
+            <div class="card-grid">
+                <blockquote class="testimonial reveal">
+                    <p class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p>"We had three weeks to plan a honeymoon and no idea where to start. Sofia sorted the
+                        Maldives in two phone calls and the villa was exactly as described."</p>
+                    <p class="who">Hannah &amp; Rob <span>Maldives, 2024</span></p>
+                </blockquote>
+
+                <blockquote class="testimonial reveal">
+                    <p class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p>"Our flight to Tokyo was moved forward by a day and WanderLux had the hotel changed
+                        before we even landed. That alone was worth booking through an agent."</p>
+                    <p class="who">The Nguyen family <span>Tokyo, 2025</span></p>
+                </blockquote>
+
+                <blockquote class="testimonial reveal">
+                    <p class="stars" aria-label="Rated 4 out of 5">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                    <p>"Good honest advice. They talked us out of a resort that would not have suited our
+                        kids and found something better for a similar price."</p>
+                    <p class="who">Marcus T. <span>Bali, 2025</span></p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="cta-band">
+        <div class="container reveal">
+            <h2>Not sure where to go yet?</h2>
+            <p>Book a free 20 minute consultation. Tell us your budget and rough dates and we will send
+                two or three options to compare.</p>
+            <a href="appointment.html" class="btn btn-primary">Request an Appointment</a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer (repeated on every page) -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <p class="footer-logo">
+                    <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                        <rect width="64" height="64" rx="14" fill="#17959e"></rect>
+                        <path d="M12 36l40-16-16 40-5-15-19-9z" fill="#ffffff"></path>
+                    </svg>
+                    WanderLux
+                </p>
+                <p>Travel made personal. Memories made unforgettable. Personalised holiday planning,
+                    guided tours and custom packages from our Melbourne office.</p>
+                <div class="social">
+                    <a href="#" aria-label="WanderLux on Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13 22v-8h3l1-4h-4V8c0-1 .3-1.6 1.8-1.6H17V3.1A24 24 0 0 0 14.6 3C12 3 10 4.6 10 7.6V10H7v4h3v8h3z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="WanderLux on Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+                    </a>
+                    <a href="#" aria-label="WanderLux on YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5 3-5 3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="calculator.html">Trip Calculator</a></li>
+                    <li><a href="appointment.html">Appointment</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html#team">Our Consultants</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="destinations.html#services">Our Services</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Get in touch</h3>
+                <ul>
+                    <li>142 Collins Street, Melbourne VIC 3000, Australia</li>
+                    <li><a href="tel:+61390123456">+61 3 9012 3456</a></li>
+                    <li><a href="mailto:hello@wanderlux.example.com">hello@wanderlux.example.com</a></li>
+                    <li>Mon &ndash; Fri, 9:00am &ndash; 5:30pm</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> WanderLux Travel Agency. Student project built for ICT502 Assessment 2.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
